@@ -1,0 +1,20 @@
+{
+  "name": "centaurdecomp-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency 4-bucket benchmark gain decomposition, 3-arm centaur human-AI marginal lift, and protocol confounder verification engine with stateless Cloudflare Pages MCP server.",
+  "license": "MIT",
+  "author": "Nguyen Quang Huy <duongynhi000005@gmail.com>",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "self-test": "node scripts/centaurdecomp_cli.mjs --self-test",
+    "verify-stage": "node scripts/centaurdecomp_cli.mjs --verify-stage",
+    "verify-email": "node scripts/centaurdecomp_cli.mjs --verify-email",
+    "test": "node tests/test_centaurdecomp_mcp.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

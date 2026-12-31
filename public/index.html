@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CentaurDecomp-MCP v1.0.0 - Benchmark Decomposition &amp; Centaur Eval Engine</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --navy: #14274e;
+      --accent: #0f766e;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #cbd5e1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main { max-width: 920px; margin: 0 auto; }
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 28px 32px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    header p { margin: 0; color: #cbd5e1; font-size: 0.98rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .kpi strong { display: block; font-size: 1.25rem; color: var(--navy); }
+    .kpi span { font-size: 0.85rem; color: var(--muted); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px 26px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--navy); }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer { font-size: 0.82rem; color: var(--muted); text-align: center; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CentaurDecomp-MCP v1.0.0</h1>
+      <p>Open-Source 4-Bucket Benchmark Gain Decomposition, 3-Arm Centaur Marginal Lift &amp; Protocol Confounder Verification Engine (MIT, Zero Dependencies)</p>
+    </header>
+
+    <div class="grid">
+      <div class="kpi"><strong>4 Buckets</strong><span>Cheating + Memorization + Shallow + OOD (exact telescoping identity)</span></div>
+      <div class="kpi"><strong>3-Arm Centaur</strong><span>Human Solo vs Set-and-Forget AI vs Interactive Centaur Synergy</span></div>
+      <div class="kpi"><strong>14 Rules</strong><span>CD-01..CD-14 AST &amp; Static Trial Confounder Audit + SARIF 2.1.0</span></div>
+      <div class="kpi"><strong>5 MCP Tools</strong><span>Stateless Cloudflare Pages JSON-RPC 2.0 (0 External Calls)</span></div>
+    </div>
+
+    <section>
+      <h2>Live Endpoints &amp; Research Proposal</h2>
+      <ul>
+        <li>1-Page Research Proposal PDF: <a href="/CentaurDecomp_MCP_Paradigm3_1Page_Proposal.pdf">/CentaurDecomp_MCP_Paradigm3_1Page_Proposal.pdf</a></li>
+        <li>Health Endpoint (GET): <a href="/health">/health</a></li>
+        <li>Streamable HTTP MCP Endpoint (POST JSON-RPC 2.0): <code>/mcp</code></li>
+        <li>MCP Server Card: <a href="/.well-known/mcp/server-card.json">/.well-known/mcp/server-card.json</a></li>
+        <li>MIT Source Repository: <a href="https://github.com/duongynhi000006-tech/centaurdecomp-mcp">github.com/duongynhi000006-tech/centaurdecomp-mcp</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Core Scientific Capabilities</h2>
+      <ul>
+        <li><strong>Exact 4-Bucket Benchmark Decomposition</strong>: Separates raw benchmark scores and successive model deltas into Cheating/Harness Leakage (<code>C</code>), Verbatim Memorization (<code>M</code>), Shallow Generalization (<code>S</code>), and True OOD Generalization (<code>O</code>), reporting stratum regression incidence and OOD retention ratio.</li>
+        <li><strong>3-Arm Centaur Lift &amp; Marginal Product</strong>: Computes interactive-over-human lift, Centaur Synergy Index (<code>q_C - max(q_H, q_A)</code>), exact paired Student-t two-sided p-value and 95% CI, Hedges' <code>g</code>, OLS skill-equalization slope, and friction-adjusted Quality-Adjusted Throughput (QAT).</li>
+        <li><strong>Dual-Runtime Protocol Verifier (CD-01..CD-14)</strong>: Python 3.10+ <code>ast.NodeVisitor</code> and pure Web-Standard JS verifier catching missing control arms, unrandomized order effects, unblinded raters, cherry-picked survivor filtering, missing rework latency telemetry, and unsafe eval execution.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Honest Pre-Grant Provenance Notice</h2>
+      <p>CentaurDecomp-MCP v1.0.0 ships verified open-source mathematical and static-audit engines calibrated strictly against five deterministic synthetic unit fixtures (<code>CD-FIX-01..05</code>). No live human-subject centaur trials or frontier model rollout benchmarks are claimed prior to funded empirical execution.</p>
+    </section>
+
+    <footer>MIT License &middot; Independent AI Evaluation Science &middot; Zero Client-Side Scripts &middot; Zero Tracking</footer>
+  </main>
+</body>
+</html>

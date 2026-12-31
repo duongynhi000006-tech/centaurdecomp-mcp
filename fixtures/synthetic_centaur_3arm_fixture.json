@@ -1,0 +1,33 @@
+{
+  "provenance_disclosure": "deterministic_synthetic_calibration_fixtures_not_live_human_or_llm_trials",
+  "fixture_ids": ["CD-FIX-03", "CD-FIX-04", "CD-FIX-05"],
+  "CD-FIX-03": {
+    "description": "Synthetic 3-arm super-additive centaur fixture where interactive human-AI lifts novices more than experts (skill compression).",
+    "trials": [
+      { "trial_id": "t01", "baseline_skill": 0.20, "human_quality": 0.38, "human_sec": 1800, "autonomous_quality": 0.62, "autonomous_sec": 420, "autonomous_rework_sec": 960, "autonomous_compute_usd": 0.80, "centaur_quality": 0.78, "centaur_sec": 900, "centaur_friction_sec": 180, "centaur_compute_usd": 0.60 },
+      { "trial_id": "t02", "baseline_skill": 0.35, "human_quality": 0.48, "human_sec": 1680, "autonomous_quality": 0.64, "autonomous_sec": 400, "autonomous_rework_sec": 900, "autonomous_compute_usd": 0.80, "centaur_quality": 0.82, "centaur_sec": 860, "centaur_friction_sec": 160, "centaur_compute_usd": 0.60 },
+      { "trial_id": "t03", "baseline_skill": 0.50, "human_quality": 0.58, "human_sec": 1560, "autonomous_quality": 0.66, "autonomous_sec": 390, "autonomous_rework_sec": 840, "autonomous_compute_usd": 0.80, "centaur_quality": 0.85, "centaur_sec": 820, "centaur_friction_sec": 150, "centaur_compute_usd": 0.60 },
+      { "trial_id": "t04", "baseline_skill": 0.65, "human_quality": 0.68, "human_sec": 1440, "autonomous_quality": 0.65, "autonomous_sec": 410, "autonomous_rework_sec": 880, "autonomous_compute_usd": 0.80, "centaur_quality": 0.87, "centaur_sec": 780, "centaur_friction_sec": 140, "centaur_compute_usd": 0.60 },
+      { "trial_id": "t05", "baseline_skill": 0.80, "human_quality": 0.79, "human_sec": 1320, "autonomous_quality": 0.67, "autonomous_sec": 400, "autonomous_rework_sec": 860, "autonomous_compute_usd": 0.80, "centaur_quality": 0.90, "centaur_sec": 740, "centaur_friction_sec": 130, "centaur_compute_usd": 0.60 },
+      { "trial_id": "t06", "baseline_skill": 0.90, "human_quality": 0.85, "human_sec": 1260, "autonomous_quality": 0.66, "autonomous_sec": 410, "autonomous_rework_sec": 870, "autonomous_compute_usd": 0.80, "centaur_quality": 0.92, "centaur_sec": 720, "centaur_friction_sec": 120, "centaur_compute_usd": 0.60 }
+    ]
+  },
+  "CD-FIX-04": {
+    "description": "Synthetic negative-synergy friction-overhead fixture where verification friction makes centaur slower than solo human.",
+    "trials": [
+      { "trial_id": "f01", "baseline_skill": 0.75, "human_quality": 0.82, "human_sec": 900, "autonomous_quality": 0.58, "autonomous_sec": 300, "autonomous_rework_sec": 900, "autonomous_compute_usd": 1.20, "centaur_quality": 0.79, "centaur_sec": 780, "centaur_friction_sec": 600, "centaur_compute_usd": 1.00 },
+      { "trial_id": "f02", "baseline_skill": 0.80, "human_quality": 0.85, "human_sec": 880, "autonomous_quality": 0.60, "autonomous_sec": 310, "autonomous_rework_sec": 860, "autonomous_compute_usd": 1.20, "centaur_quality": 0.81, "centaur_sec": 760, "centaur_friction_sec": 580, "centaur_compute_usd": 1.00 },
+      { "trial_id": "f03", "baseline_skill": 0.85, "human_quality": 0.88, "human_sec": 840, "autonomous_quality": 0.59, "autonomous_sec": 320, "autonomous_rework_sec": 880, "autonomous_compute_usd": 1.20, "centaur_quality": 0.84, "centaur_sec": 740, "centaur_friction_sec": 560, "centaur_compute_usd": 1.00 },
+      { "trial_id": "f04", "baseline_skill": 0.90, "human_quality": 0.90, "human_sec": 820, "autonomous_quality": 0.61, "autonomous_sec": 300, "autonomous_rework_sec": 840, "autonomous_compute_usd": 1.20, "centaur_quality": 0.86, "centaur_sec": 720, "centaur_friction_sec": 540, "centaur_compute_usd": 1.00 }
+    ]
+  },
+  "CD-FIX-05": {
+    "description": "Synthetic expert-amplification fixture where higher-skill humans extract greater marginal centaur lift.",
+    "trials": [
+      { "trial_id": "e01", "baseline_skill": 0.25, "human_quality": 0.44, "human_sec": 1500, "autonomous_quality": 0.60, "autonomous_sec": 360, "autonomous_rework_sec": 720, "autonomous_compute_usd": 0.70, "centaur_quality": 0.52, "centaur_sec": 1080, "centaur_friction_sec": 240, "centaur_compute_usd": 0.50 },
+      { "trial_id": "e02", "baseline_skill": 0.45, "human_quality": 0.52, "human_sec": 1440, "autonomous_quality": 0.61, "autonomous_sec": 360, "autonomous_rework_sec": 700, "autonomous_compute_usd": 0.70, "centaur_quality": 0.66, "centaur_sec": 980, "centaur_friction_sec": 200, "centaur_compute_usd": 0.50 },
+      { "trial_id": "e03", "baseline_skill": 0.65, "human_quality": 0.60, "human_sec": 1380, "autonomous_quality": 0.62, "autonomous_sec": 360, "autonomous_rework_sec": 680, "autonomous_compute_usd": 0.70, "centaur_quality": 0.82, "centaur_sec": 880, "centaur_friction_sec": 160, "centaur_compute_usd": 0.50 },
+      { "trial_id": "e04", "baseline_skill": 0.85, "human_quality": 0.68, "human_sec": 1320, "autonomous_quality": 0.63, "autonomous_sec": 360, "autonomous_rework_sec": 660, "autonomous_compute_usd": 0.70, "centaur_quality": 0.96, "centaur_sec": 780, "centaur_friction_sec": 120, "centaur_compute_usd": 0.50 }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2025-06-18",
+  "name": "centaurdecomp-mcp",
+  "version": "1.0.0",
+  "description": "Stateless Streamable HTTP MCP server for 4-bucket AI benchmark gain decomposition (cheating, memorization, shallow generalization, OOD generalization), 3-arm centaur human-AI marginal lift analysis, and evaluation protocol confounder auditing.",
+  "homepage": "https://centaurdecomp-mcp.pages.dev",
+  "repository": "https://github.com/duongynhi000006-tech/centaurdecomp-mcp",
+  "license": "MIT",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://centaurdecomp-mcp.pages.dev/mcp",
+    "methods": ["POST"]
+  },
+  "healthEndpoint": "https://centaurdecomp-mcp.pages.dev/health",
+  "proposalPdfUrl": "https://centaurdecomp-mcp.pages.dev/CentaurDecomp_MCP_Paradigm3_1Page_Proposal.pdf",
+  "tools": [
+    {
+      "name": "decompose_benchmark_gains",
+      "description": "Decompose benchmark scores and model-pair gains across 4 matched buckets: cheating/leakage, memorization, shallow generalization, and true OOD generalization, including stratum regression incidence."
+    },
+    {
+      "name": "compute_centaur_lift",
+      "description": "Compute 3-arm centaur evaluation metrics (Human Solo vs Autonomous Set-and-Forget AI vs Interactive Centaur): synergy index, exact paired Student-t p-value and 95% CI, Hedges' g, OLS skill-equalization slope, and quality-adjusted marginal product lift."
+    },
+    {
+      "name": "audit_centaur_protocol",
+      "description": "Static evaluation protocol and confounder verifier (CD-01..CD-14) with optional OASIS SARIF 2.1.0 output."
+    },
+    {
+      "name": "run_reference_calibration_suite",
+      "description": "Execute deterministic synthetic calibration unit fixtures (CD-FIX-01..05) verifying mathematical identities and protocol guards (explicitly non-empirical pre-grant unit fixtures)."
+    },
+    {
+      "name": "list_centaur_methodology",
+      "description": "Return exact closed-form formulas for 4-bucket decomposition, centaur lift, and the CD-01..CD-14 protocol confounder catalog."
+    }
+  ]
+}

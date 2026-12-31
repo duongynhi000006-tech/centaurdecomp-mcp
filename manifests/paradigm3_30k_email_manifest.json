@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "grant_program": "Paradigm 3 Research Grants",
+  "grant_primary_source_url": "https://www.paradigm3.org/research/fund",
+  "submission_channel": "direct_email",
+  "recipient_email": "hi@paradigm3.org",
+  "recipient_contacts": [
+    "Gavin Leech",
+    "Max Henderson",
+    "Paradigm 3 Research Team"
+  ],
+  "applicant": {
+    "legal_name": "Nguyen Quang Huy",
+    "email": "duongynhi000005@gmail.com",
+    "location": "Vietnam",
+    "status": "Independent AI Evaluation Researcher (Solo)"
+  },
+  "project": {
+    "name": "CentaurDecomp-MCP",
+    "version": "1.0.0",
+    "license": "MIT",
+    "github_repo_url": "https://github.com/duongynhi000006-tech/centaurdecomp-mcp",
+    "cloudflare_pages_url": "https://centaurdecomp-mcp.pages.dev",
+    "mcp_endpoint_url": "https://centaurdecomp-mcp.pages.dev/mcp",
+    "health_endpoint_url": "https://centaurdecomp-mcp.pages.dev/health",
+    "proposal_pdf_url": "https://centaurdecomp-mcp.pages.dev/CentaurDecomp_MCP_Paradigm3_1Page_Proposal.pdf"
+  },
+  "funding_request": {
+    "currency": "USD",
+    "duration_months": 6,
+    "requested_total_usd": 30000,
+    "phase1_modular_option_usd": 15000,
+    "upfront_requested_usd": 0,
+    "budget_line_items": [
+      {
+        "item": "PI Researcher Labor (720 hours @ $25/hr Vietnam COL)",
+        "usd": 18000
+      },
+      {
+        "item": "Blinded Human-Centaur Pilot Stipends & Double-Blind Scoring (30 participants x 3 tasks)",
+        "usd": 6000
+      },
+      {
+        "item": "API Evaluation & 4-Bucket Perturbation Credits",
+        "usd": 4000
+      },
+      {
+        "item": "Open Replication Bundle & Stateless CI/Pages Hosting",
+        "usd": 2000
+      }
+    ]
+  },
+  "paradigm3_fund_questions_addressed": [
+    "Decomposing mere benchmark gains into 1) cheating, 2) memorization, 3) shallow generalization, and 4) OOD generalization",
+    "Work on 'centaur evals' (evaluating AI systems by how much they help users)",
+    "Can interactive AI tools outdo fully-automated 'set and forget' AIs?",
+    "How is the generalization gap changing?: how much worse are AIs at new tasks?"
+  ],
+  "calibration_fixture_ids": [
+    "CD-FIX-01",
+    "CD-FIX-02",
+    "CD-FIX-03",
+    "CD-FIX-04",
+    "CD-FIX-05"
+  ],
+  "falsification_rule_ids": [
+    "P3-F1",
+    "P3-F2",
+    "P3-F3"
+  ],
+  "provenance_disclosure": "deterministic_synthetic_calibration_fixtures_not_live_human_or_llm_trials",
+  "email_pitch": {
+    "to": "hi@paradigm3.org",
+    "subject": "Grant Inquiry ($30k / 6m): CentaurDecomp-MCP - Open 4-Bucket Eval Decomposition & Centaur Lift Engine",
+    "max_body_words": 280,
+    "body_lines": [
+      "Hi Gavin, Max, and the Paradigm 3 team,",
+      "",
+      "I am an independent AI evaluation researcher in Vietnam proposing a 6-month, $30,000 USD open-source research grant (with a $15,000 / 3-month Phase-1 option) targeting three questions on your /research/fund list: (1) decomposing benchmark gains into cheating, memorization, shallow generalization, and OOD generalization; (2) standardized 3-arm centaur evals measuring marginal human lift; and (3) tracking whether interactive human-AI tools beat set-and-forget automation once rework and verification friction are priced in.",
+      "",
+      "To show concrete execution up front, I built and open-sourced CentaurDecomp-MCP v1.0.0 (MIT, zero external dependencies, dual Python AST + stateless Cloudflare Pages MCP server):",
+      "- 1-Page Proposal PDF: https://centaurdecomp-mcp.pages.dev/CentaurDecomp_MCP_Paradigm3_1Page_Proposal.pdf",
+      "- Live Stateless MCP Server: https://centaurdecomp-mcp.pages.dev (POST /mcp, GET /health)",
+      "- MIT Code & Tests: https://github.com/duongynhi000006-tech/centaurdecomp-mcp",
+      "",
+      "What is already implemented (calibrated strictly on 5 deterministic synthetic fixtures CD-FIX-01..05, with zero live human or LLM rollout claims prior to funding):",
+      "1. Exact 4-bucket telescoping gain decomposition (A_raw = C + M + S + O) plus successive model-pair OOD stratum regression incidence.",
+      "2. 3-arm Centaur Lift engine (Human Solo vs Set-and-Forget AI vs Interactive Centaur) computing Synergy Index, exact Student-t p-values & 95% CIs, Hedges' g, OLS skill-equalization slope, and friction-adjusted QAT.",
+      "3. 14-rule AST/static trial confounder verifier (CD-01..CD-14 + SARIF 2.1.0) catching unrandomized arm order, unblinded raters, and survivor-bias filtering.",
+      "",
+      "Funding covers 720h Vietnam-COL PI time ($18k), blinded 30-participant centaur pilot stipends ($6k), matched API eval credits ($4k), and open replication artifacts ($2k), governed by 3 pre-registered falsification rules (P3-F1..P3-F3).",
+      "",
+      "Best regards,",
+      "Nguyen Quang Huy",
+      "duongynhi000005@gmail.com"
+    ]
+  }
+}
